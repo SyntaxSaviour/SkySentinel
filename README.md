@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=32&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=🚁+SKYSENTINEL;AI+Rescue+Drone+Navigation+System;BFS+%7C+DFS+%7C+A*+Pathfinding" alt="Typing SVG" />
-
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-00c8ff?style=for-the-badge&logo=python&logoColor=white&labelColor=020b18)
@@ -29,17 +27,17 @@
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│  🚁  SKYSENTINEL · AI RESCUE DRONE AGENT            │
-│  ▸ BFS · DFS · A* PATHFINDING · GRID WORLD ENGINE  │
+│  🚁  SKYSENTINEL · AI RESCUE DRONE AGENT           │
+│  ▸ BFS · DFS · A* PATHFINDING · GRID WORLD ENGINE   │
 ├──────────────┬──────────────┬───────────────────────┤
 │  ALGORITHM   │  PATH LENGTH │  NODES EXPLORED       │
 │    A*        │      7       │        7              │
 ├──────────────┴──────────────┴───────────────────────┤
 │  . # . . . . . . #   🚁 = Drone Start               │
-│  . . # . # . . . .   🎯 = Victim                    │
-│  # # . . . # . . .   * = A* Path                   │
-│  . . . . # . # . .   # = Obstacle                  │
-│  # . . . . V * * *   . = Free Cell                 │
+│  . . # . # . . . .   🎯 = Victim                    |                    
+│  # # . . . # . . .   * = A* Path                    │
+│  . . . . # . # . .   # = Obstacle                   │
+│  # . . . . V * * *   . = Free Cell                  │
 └─────────────────────────────────────────────────────┘
 ```
 
